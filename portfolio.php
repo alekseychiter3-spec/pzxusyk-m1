@@ -45,10 +45,6 @@ if ($userID === 0) {
                 <p class="empty">Раздел "О себе не заполнен."</p>
             </div>
         </div>
-        
-        <div class="sidebar">
-
-        </div>
     </div>
 
     <div class="footer">
